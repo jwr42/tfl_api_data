@@ -1,0 +1,9 @@
+[project]
+name = "tfl_api_data"
+version = "0.1.0"
+requires-python = ">= 3.13.9"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+]
